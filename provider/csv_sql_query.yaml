@@ -1,0 +1,17 @@
+extra:
+  python:
+    source: provider/csv_sql_query.py
+identity:
+  author: aopstudio
+  description:
+    en_US: CSV SQL Query tool to run SQL queries on uploaded CSV files and return results.
+    zh_Hans: CSV SQL 查询工具，支持对上传的 CSV 文件执行 SQL 查询并返回结果。
+  icon: icon.svg
+  label:
+    en_US: CSV SQL Query Tool
+    zh_Hans: CSV SQL 查询工具
+  name: csv_sql_query
+  tags:
+  - utilities
+tools:
+- tools/csv_sql_query.yaml

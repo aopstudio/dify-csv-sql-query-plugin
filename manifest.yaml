@@ -1,0 +1,35 @@
+author: aopstudio
+created_at: '2025-12-10T08:03:44.658609186Z'
+description:
+  en_US: CSV SQL Query tool to run SQL queries on uploaded CSV files and return results.
+  zh_Hans: CSV SQL 查询工具，支持对上传的 CSV 文件执行 SQL 查询并返回结果。
+icon: icon.svg
+label:
+  en_US: CSV SQL Query Tool
+  zh_Hans: CSV SQL 查询工具
+meta:
+  arch:
+  - amd64
+  - arm64
+  runner:
+    entrypoint: main
+    language: python
+    version: '3.12'
+  version: 0.0.1
+name: csv_sql_query
+plugins:
+  tools:
+  - provider/csv_sql_query.yaml
+privacy: PRIVACY.md
+resource:
+  memory: 1048576
+  permission:
+    model:
+      enabled: true
+      llm: true
+    tool:
+      enabled: true
+tags:
+- utilities
+type: plugin
+version: 0.0.1

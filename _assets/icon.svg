@@ -1,0 +1,10 @@
+<svg width="450" height="450" xmlns="http://www.w3.org/2000/svg">
+
+ <g>
+  <title>Layer 1</title>
+  <rect stroke="#56aaff" id="svg_5" height="288.99999" width="288.99999" y="66.5" x="78" stroke-width="15" fill="none"/>
+  <text xml:space="preserve" text-anchor="start" font-family="Noto Sans JP" font-size="120" id="svg_13" y="253.5" x="101" stroke-width="10" stroke="#56aaff" fill="#56aaff">CSV</text>
+  <ellipse stroke="#56aaff" ry="54" rx="54" id="svg_14" cy="315.5" cx="326" stroke-width="15" fill="#ffffff"/>
+  <line id="svg_16" y2="437.5" x2="436" y1="355.5" x1="365" stroke-width="15" stroke="#56aaff" fill="none"/>
+ </g>
+</svg>
